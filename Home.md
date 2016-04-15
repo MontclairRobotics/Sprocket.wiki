@@ -18,5 +18,5 @@ For example, getting a simple DriveTrain up and running takes only 3 simple step
 
 
 We support practically every type of drive train imaginable, including Standard drive, Mecanum Drive, Kiwi Drive, and even Swerve drive.  
-Our package also includes support for multiple USB cameras, auto-tuning PID controllers, and more.
+Our package also includes support for multiple USB cameras, auto-tuning PID controllers, and more.  
 Sprocket is a project made by Montclair Robotics FRC team 555.  
