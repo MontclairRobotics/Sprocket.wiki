@@ -7,9 +7,14 @@ while still retaining a large amount of functionality for teams to play around w
 
 For example, getting a simple DriveTrain up and running takes only 3 simple steps.
 
-    int[] leftWheels={0,1},rightWheels={2,3}; //Define ports for the motors
-    DriveTrain driveTrain=DriveTrain.makeStandard(leftWheels, rightWheels, motorType);//Create a DriveTrain
-    ArcadeTranslator driver=new ArcadeTranslator(driveTrain, Control.getJoystick(0));//Attach it to Joystick 0
+    //Define ports for the motors
+    int[] leftWheels={0,1},rightWheels={2,3}; 
+    
+    //Create a DriveTrain
+    DriveTrain driveTrain=DriveTrain.makeStandard(leftWheels, rightWheels, motorType);
+    
+    //Attach it to Joystick 0
+    ArcadeTranslator driver=new ArcadeTranslator(driveTrain, Control.getJoystick(0));
 
 
 We support practically every type of drive train imaginable, including Standard drive, Mecanum Drive, Kiwi Drive, and even Swerve drive.  
