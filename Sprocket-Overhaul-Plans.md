@@ -31,6 +31,11 @@
     - Create more later on, start with the basics though
 - Also freshen up the README
 
+## Instrumentation
+- Create debug options for each class
+- Track method timings and be able to post them to Smart Dashboard
+- Extend on dashboard class to print debugs
+- Other tools and extensive documentation to help debug
 ----
 
 
