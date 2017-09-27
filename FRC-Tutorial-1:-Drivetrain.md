@@ -40,5 +40,7 @@ Now, let's set up our motors. Most code for setting up our robot goes in `robotI
     builder.addWheel(Motor controller, offset vector, force angle)
 
 **Motor controller**: Any WPILib or 3rd party class for a motor controller. Must extend SpeedController.
+
 **Offset vector**: This variable should symbolize the position of the wheel this variable is controlling compared to the geometric center of the robot. You can describe this using arbitrary units or real world units, and using either the `XY` class for Cartesian coordinates or `Polar` for polar coordinates. In the method above, we're just using 1 and -1 to symbolize the various corners of the robot.
+
 **Force angle**: The angle on which the wheel applies force. Tank wheels apply force in the same direction that they're rotating, of course. Mecanum wheels apply force on a 45 degree angle in either direction.
