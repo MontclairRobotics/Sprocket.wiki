@@ -6,12 +6,34 @@ You'll want to completely remove everything in the default class Eclipse creates
 	
 	package org.usfirst.frc.team555.robot;
 	
-	import org.montclairrobotics.sprocket.SprocketRobot;
+	import org.montclairrobotics.sprocket.core.Sprocket.MODE;
+	import org.montclairrobotics.sprocket.frc.FRCRobot;
 	
-	public class Robot extends SprocketRobot {
+	public class Robot extends FRCRobot {
 	
 		@Override
-		public void robotInit() {
+		public void debugs() {
+			
+		}
+	
+		@Override
+		public void disable() {
+			
+		}
+	
+		@Override
+		public void disabledUpdate() {
+			
+		}
+	
+		@Override
+		public void enable(MODE mode) {
+			
+		}
+	
+		@Override
+		public void setup() {
+			
 		}
 	
 		@Override
@@ -21,12 +43,12 @@ You'll want to completely remove everything in the default class Eclipse creates
 		
 	}
 
-The class `SprocketRobot` itself inherits IterativeRobot, and handles many of the interactions with the WPILib main loop. Here we override `robotInit()` and `update()` right out of the box. Most of your code (at least the code that'll be in the Robot class) will be in these two methods, with `robotInit()` being called when the robot first turns on and `update()` being called once every 50 milliseconds while the robot is enabled. There are other methods you can override which are more specific, these can be found in the SprocketRobot javadocs.
+The class `FRCRobot` itself inherits IterativeRobot, and handles many of the interactions with the WPILib main loop. `FRCRobot` contains a bunch of abstract methods which we have to override to use the class. We won't be using a lot of these right now and most of your code (at least the code that'll be in the main Robot class) will be in two methods, `setup()` which is called when the robot first turns on and `update()` which is called once every 50 milliseconds while the robot is enabled. There are other methods you can override which are more specific, these can be found in the SprocketRobot javadocs.
 
-Now, let's set up our motors. Most code for setting up our robot goes in `robotInit()`, so let's initialize a `DriveTrainBuilder` and add some motors to our drivetrain. For the purposes of this tutorial, we'll be creating code for four tank drive wheels each individually driven by their own motor, and set up symmetrically on the X and Y axises, without using encoders:
+Now, let's set up our motors. Most code for setting up our robot goes in `setup()`, so let's initialize a `DriveTrainBuilder` and add some motors to our drivetrain. For the purposes of this tutorial, we'll be creating code for four tank drive wheels each individually driven by their own motor, and set up symmetrically on the X and Y axises, without using encoders:
 
 	@Override
-	public void robotInit() {
+	public void setup() {
 		DriveTrainBuilder builder = new DriveTrainBuilder();
 		
 		builder.addWheel(new Talon(0), new XY(-1, 1), Angle.ZERO); //Front left
