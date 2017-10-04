@@ -51,10 +51,10 @@ Now, let's set up our motors. Most code for setting up our robot goes in `setup(
 	public void setup() {
 		DriveTrainBuilder builder = new DriveTrainBuilder();
 		
-		builder.addWheel(new Talon(0), new XY(-1, 1), Angle.ZERO); //Front left
-		builder.addWheel(new Talon(1), new XY(1, 1), Angle.ZERO); //Front right
-		builder.addWheel(new Talon(2), new XY(-1, -1), Angle.ZERO); //Rear left
-		builder.addWheel(new Talon(3), new XY(1, -1), Angle.ZERO); //Rear right
+		builder.addWheel(new FRCMotor(new Talon(0)), new XY(-1, 1), Angle.ZERO); //Front left
+		builder.addWheel(new FRCMotor(new Talon(1)), new XY(1, 1), Angle.ZERO); //Front right
+		builder.addWheel(new FRCMotor(new Talon(2)), new XY(-1, -1), Angle.ZERO); //Rear left
+		builder.addWheel(new FRCMotor(new Talon(3)), new XY(1, -1), Angle.ZERO); //Rear right
 	}
 
 `DriveTrainBuilder` is a helper class which initializes a `DriveTrain`. The `DriveTrain` constructor can be lengthy so `DriveTrainBuilder` helps break that process down. We start by initializing the builder with a blank constructor, and then we can start adding wheels to our `DriveTrain`. There's several different methods to add wheels to a `DriveTrain` depending on how they're geared and set up. When setting up a simple `DriveTrain` like we're doing here, `addWheel()` is a good method to use.
